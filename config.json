@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "node",
+  "upstream": {
+    "repository": "oven-sh/setup-bun",
+    "synced_tag": "v2.2.0",
+    "synced_commit": "0c5077e51419868618aeaa5fe8019c62421857d6",
+    "archived": false
+  }
+}
